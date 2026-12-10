@@ -1,0 +1,21 @@
+ERC report (2026-12-10T22:33:21+0100, Encoding UTF8)
+
+***** Sheet /
+
+***** Sheet /POWER_INPUT/
+
+***** Sheet /ENVIRONMENTAL_SENSOR/
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(152.40 mm, 106.68 mm): Symbol U1 Pin 5 [SDO, Bidirectional, Line]
+    @(177.80 mm, 86.36 mm): Symbol #FLG206 Pin 1 [Power output, Line]
+
+***** Sheet /INERTIAL_SENSOR/
+
+***** Sheet /TEMPERATURE_SENSOR/
+
+***** Sheet /COMMUNICATION_INTERFACE/
+
+***** Sheet /OBC_INTERFACE/
+
+ ** ERC messages: 1  Errors 0  Warnings 1

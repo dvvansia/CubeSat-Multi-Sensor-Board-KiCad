@@ -1,0 +1,147 @@
+PIN-TO-NET CHECK (expected from datasheets vs kicad-cli netlist)
+  C1.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  C1.2    expected GND           netlist GND           OK
+  C2.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  C2.2    expected GND           netlist GND           OK
+  C3.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  C3.2    expected GND           netlist GND           OK
+  C4.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  C4.2    expected GND           netlist GND           OK
+  C5.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  C5.2    expected GND           netlist GND           OK
+  C6.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  C6.2    expected GND           netlist GND           OK
+  C7.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  C7.2    expected GND           netlist GND           OK
+  J1.1    expected +3V3_IN       netlist +3V3_IN       OK
+  J1.2    expected GND           netlist GND           OK
+  J2.1    expected +3V3_OBC      netlist +3V3_OBC      OK
+  J2.10   expected IMU_CS_ACC    netlist IMU_CS_ACC    OK
+  J2.11   expected IMU_CS_GYRO   netlist IMU_CS_GYRO   OK
+  J2.12   expected IMU_INT1      netlist IMU_INT1      OK
+  J2.13   expected IMU_INT2      netlist IMU_INT2      OK
+  J2.14   expected TEMP_ALERT    netlist TEMP_ALERT    OK
+  J2.15   expected GND           netlist GND           OK
+  J2.2    expected GND           netlist GND           OK
+  J2.3    expected I2C_SCL       netlist I2C_SCL       OK
+  J2.4    expected I2C_SDA       netlist I2C_SDA       OK
+  J2.5    expected GND           netlist GND           OK
+  J2.6    expected IMU_SCK       netlist IMU_SCK       OK
+  J2.7    expected IMU_MOSI      netlist IMU_MOSI      OK
+  J2.8    expected IMU_MISO      netlist IMU_MISO      OK
+  J2.9    expected GND           netlist GND           OK
+  J2.MP   expected (no connect)  netlist (no connect)  OK
+  J3.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  J3.10   expected IMU_CS_GYRO   netlist IMU_CS_GYRO   OK
+  J3.11   expected IMU_INT1      netlist IMU_INT1      OK
+  J3.12   expected IMU_INT2      netlist IMU_INT2      OK
+  J3.2    expected GND           netlist GND           OK
+  J3.3    expected I2C_SCL       netlist I2C_SCL       OK
+  J3.4    expected I2C_SDA       netlist I2C_SDA       OK
+  J3.5    expected TEMP_ALERT    netlist TEMP_ALERT    OK
+  J3.6    expected IMU_SCK       netlist IMU_SCK       OK
+  J3.7    expected IMU_MOSI      netlist IMU_MOSI      OK
+  J3.8    expected IMU_MISO      netlist IMU_MISO      OK
+  J3.9    expected IMU_CS_ACC    netlist IMU_CS_ACC    OK
+  JP1.1   expected +3V3_OBC      netlist +3V3_OBC      OK
+  JP1.2   expected +3V3_IN       netlist +3V3_IN       OK
+  JP2.1   expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  JP2.2   expected BME280_CS     netlist BME280_CS     OK
+  Q1.2    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  Q1.3    expected +3V3_IN       netlist +3V3_IN       OK
+  R2.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  R2.2    expected I2C_SCL       netlist I2C_SCL       OK
+  R3.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  R3.2    expected I2C_SDA       netlist I2C_SDA       OK
+  R4.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  R4.2    expected TEMP_ALERT    netlist TEMP_ALERT    OK
+  R5.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  R5.2    expected IMU_CS_ACC    netlist IMU_CS_ACC    OK
+  R6.1    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  R6.2    expected IMU_CS_GYRO   netlist IMU_CS_GYRO   OK
+  R7.1    expected IMU_INT1      netlist IMU_INT1      OK
+  R7.2    expected GND           netlist GND           OK
+  R8.1    expected IMU_INT2      netlist IMU_INT2      OK
+  R8.2    expected GND           netlist GND           OK
+  TP1.1   expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  TP2.1   expected GND           netlist GND           OK
+  TP3.1   expected I2C_SCL       netlist I2C_SCL       OK
+  TP4.1   expected I2C_SDA       netlist I2C_SDA       OK
+  TP5.1   expected IMU_SCK       netlist IMU_SCK       OK
+  TP6.1   expected IMU_MOSI      netlist IMU_MOSI      OK
+  TP7.1   expected IMU_MISO      netlist IMU_MISO      OK
+  TP8.1   expected IMU_CS_ACC    netlist IMU_CS_ACC    OK
+  TP9.1   expected IMU_CS_GYRO   netlist IMU_CS_GYRO   OK
+  TP10.1  expected IMU_INT1      netlist IMU_INT1      OK
+  TP11.1  expected IMU_INT2      netlist IMU_INT2      OK
+  TP12.1  expected TEMP_ALERT    netlist TEMP_ALERT    OK
+  U1.1    expected GND           netlist GND           OK
+  U1.2    expected BME280_CS     netlist BME280_CS     OK
+  U1.3    expected I2C_SDA       netlist I2C_SDA       OK
+  U1.4    expected I2C_SCL       netlist I2C_SCL       OK
+  U1.5    expected GND           netlist GND           OK
+  U1.6    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  U1.7    expected GND           netlist GND           OK
+  U1.8    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  U2.1    expected (no connect)  netlist (no connect)  OK
+  U2.10   expected IMU_MISO      netlist IMU_MISO      OK
+  U2.11   expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  U2.12   expected IMU_INT2      netlist IMU_INT2      OK
+  U2.13   expected (no connect)  netlist (no connect)  OK
+  U2.14   expected IMU_CS_ACC    netlist IMU_CS_ACC    OK
+  U2.15   expected IMU_MISO      netlist IMU_MISO      OK
+  U2.16   expected IMU_INT1      netlist IMU_INT1      OK
+  U2.2    expected GND           netlist GND           OK
+  U2.3    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  U2.4    expected GND           netlist GND           OK
+  U2.5    expected IMU_CS_GYRO   netlist IMU_CS_GYRO   OK
+  U2.6    expected GND           netlist GND           OK
+  U2.7    expected GND           netlist GND           OK
+  U2.8    expected IMU_SCK       netlist IMU_SCK       OK
+  U2.9    expected IMU_MOSI      netlist IMU_MOSI      OK
+  U3.1    expected I2C_SCL       netlist I2C_SCL       OK
+  U3.2    expected GND           netlist GND           OK
+  U3.3    expected TEMP_ALERT    netlist TEMP_ALERT    OK
+  U3.4    expected GND           netlist GND           OK
+  U3.5    expected +3V3_SENSOR   netlist +3V3_SENSOR   OK
+  U3.6    expected I2C_SDA       netlist I2C_SDA       OK
+nets checked: 106 -> ALL OK
+
+SYMBOL-PIN vs FOOTPRINT-PAD CHECK
+  C1    Capacitor_SMD:C_1206_3216Metric                                  pins 1,2                                      pads 1,2                                      OK
+  C2    Capacitor_SMD:C_0603_1608Metric                                  pins 1,2                                      pads 1,2                                      OK
+  J1    Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical              pins 1,2                                      pads 1,2                                      OK
+  JP1   Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm            pins 1,2                                      pads 1,2                                      OK
+  Q1    Package_TO_SOT_SMD:SOT-23                                        pins 1,2,3                                    pads 1,2,3                                    OK
+  R1    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  TP1   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP2   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  C3    Capacitor_SMD:C_0603_1608Metric                                  pins 1,2                                      pads 1,2                                      OK
+  C4    Capacitor_SMD:C_0603_1608Metric                                  pins 1,2                                      pads 1,2                                      OK
+  JP2   Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm         pins 1,2                                      pads 1,2                                      OK
+  TP3   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP4   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  U1    CubeSat_Sensors:Bosch_BME280_LGA-8_2.5x2.5mm_P0.65mm             pins 1,2,3,4,5,6,7,8                          pads 1,2,3,4,5,6,7,8                          OK
+  C5    Capacitor_SMD:C_0603_1608Metric                                  pins 1,2                                      pads 1,2                                      OK
+  C6    Capacitor_SMD:C_0603_1608Metric                                  pins 1,2                                      pads 1,2                                      OK
+  TP5   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP6   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP7   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP8   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP9   TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP10  TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  TP11  TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  U2    CubeSat_Sensors:Bosch_BMI088_LGA-16_3x4.5mm_P0.5mm               pins 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16   pads 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16   OK
+  C7    Capacitor_SMD:C_0603_1608Metric                                  pins 1,2                                      pads 1,2                                      OK
+  TP12  TestPoint:TestPoint_Pad_D1.5mm                                   pins 1                                        pads 1                                        OK
+  U3    CubeSat_Sensors:TI_DRV0006B_WSON-6_2x2mm_P0.65mm_NoEPLand        pins 1,2,3,4,5,6                              pads 1,2,3,4,5,6                              OK
+  J3    Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical       pins 1,2,3,4,5,6,7,8,9,10,11,12               pads 1,2,3,4,5,6,7,8,9,10,11,12               OK
+  R2    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  R3    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  R4    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  R5    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  R6    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  R7    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  R8    Resistor_SMD:R_0603_1608Metric                                   pins 1,2                                      pads 1,2                                      OK
+  J2    Connector_JST:JST_GH_BM15B-GHS-TBT_1x15-1MP_P1.25mm_Vertical     pins 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,MP   pads 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,MP   OK
+components checked: 36 -> ALL OK

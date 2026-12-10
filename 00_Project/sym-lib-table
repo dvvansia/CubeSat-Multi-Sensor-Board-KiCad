@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CubeSat_Sensors")(type "KiCad")(uri "${KIPRJMOD}/../01_Libraries/CubeSat_Sensors.kicad_sym")(options "")(descr "Project library: BME280, BMI088, TMP117 (built from Bosch / TI datasheets)"))
+)

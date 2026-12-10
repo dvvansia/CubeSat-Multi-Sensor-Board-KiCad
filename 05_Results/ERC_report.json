@@ -1,0 +1,68 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T22:33:23+0100",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/4764223d-a19a-533a-93df-119a6b6da86a",
+            "violations": []
+        },
+        {
+            "path": "/POWER_INPUT/",
+            "uuid_path": "/4764223d-a19a-533a-93df-119a6b6da86a/47d21281-eae8-54c1-baff-e810213dc942",
+            "violations": []
+        },
+        {
+            "path": "/ENVIRONMENTAL_SENSOR/",
+            "uuid_path": "/4764223d-a19a-533a-93df-119a6b6da86a/5715c4e3-18aa-5249-be9c-f08802faa4f6",
+            "violations": [
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 5 [SDO, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.0668
+                            },
+                            "uuid": "433f4a1c-dd9d-57ac-9651-9c459f78e243"
+                        },
+                        {
+                            "description": "Symbol #FLG206 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 1.778,
+                                "y": 0.8636
+                            },
+                            "uuid": "0e7a9aae-8ddd-56fa-b6eb-5439f5badd78"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/INERTIAL_SENSOR/",
+            "uuid_path": "/4764223d-a19a-533a-93df-119a6b6da86a/a007fafa-5c7d-5ad2-9410-a5a261209590",
+            "violations": []
+        },
+        {
+            "path": "/TEMPERATURE_SENSOR/",
+            "uuid_path": "/4764223d-a19a-533a-93df-119a6b6da86a/876a63ea-dad8-556b-a38a-380a98b41b71",
+            "violations": []
+        },
+        {
+            "path": "/COMMUNICATION_INTERFACE/",
+            "uuid_path": "/4764223d-a19a-533a-93df-119a6b6da86a/c1025cfe-9694-578c-884d-ccaa21c2bbd8",
+            "violations": []
+        },
+        {
+            "path": "/OBC_INTERFACE/",
+            "uuid_path": "/4764223d-a19a-533a-93df-119a6b6da86a/895ff358-5506-5dad-ac12-1b6bc9a256e2",
+            "violations": []
+        }
+    ],
+    "source": "CubeSat_Multi_Sensor.kicad_sch"
+}

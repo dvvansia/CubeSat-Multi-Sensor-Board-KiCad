@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CubeSat_Sensors")(type "KiCad")(uri "${KIPRJMOD}/../01_Libraries/CubeSat_Sensors.pretty")(options "")(descr "Project footprints: Bosch LGA-8 / LGA-16, TI DRV0006B WSON-6 (manufacturer land patterns)"))
+)

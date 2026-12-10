@@ -1,0 +1,71 @@
+== BME280  custom Bosch_BME280_LGA-8_2.5x2.5mm_P0.65mm  vs  stock Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering  (stock rotated 90 deg)
+   pad 1   custom x= 1.0250 y=-0.9750 0.500x0.350   stock x= 1.0250 y=-0.9750 0.500x0.350  MATCH
+   pad 2   custom x= 1.0250 y=-0.3250 0.500x0.350   stock x= 1.0250 y=-0.3250 0.500x0.350  MATCH
+   pad 3   custom x= 1.0250 y= 0.3250 0.500x0.350   stock x= 1.0250 y= 0.3250 0.500x0.350  MATCH
+   pad 4   custom x= 1.0250 y= 0.9750 0.500x0.350   stock x= 1.0250 y= 0.9750 0.500x0.350  MATCH
+   pad 5   custom x=-1.0250 y= 0.9750 0.500x0.350   stock x=-1.0250 y= 0.9750 0.500x0.350  MATCH
+   pad 6   custom x=-1.0250 y= 0.3250 0.500x0.350   stock x=-1.0250 y= 0.3250 0.500x0.350  MATCH
+   pad 7   custom x=-1.0250 y=-0.3250 0.500x0.350   stock x=-1.0250 y=-0.3250 0.500x0.350  MATCH
+   pad 8   custom x=-1.0250 y=-0.9750 0.500x0.350   stock x=-1.0250 y=-0.9750 0.500x0.350  MATCH
+   symbol pins (custom name / stock name / custom type):
+     1   GND        GND        power_in
+     2   CSB        CSB        input
+     3   SDI        SDI        bidirectional
+     4   SCK        SCK        input
+     5   SDO        SDO        bidirectional
+     6   VDDIO      VDDIO      power_in
+     7   GND        GND        power_in
+     8   VDD        VDD        power_in
+   symbol pins == footprint pads: OK ['1', '2', '3', '4', '5', '6', '7', '8']
+== BMI088  custom Bosch_BMI088_LGA-16_3x4.5mm_P0.5mm  vs  stock Package_LGA:Bosch_LGA-16_4.5x3mm_P0.5mm_LayoutBorder7x1y_ClockwisePinNumbering  (stock rotated 90 deg)
+   pad 1   custom x= 1.2625 y=-1.5000 0.675x0.250   stock x= 1.2625 y=-1.5000 0.675x0.250  MATCH
+   pad 2   custom x= 1.2625 y=-1.0000 0.675x0.250   stock x= 1.2625 y=-1.0000 0.675x0.250  MATCH
+   pad 3   custom x= 1.2625 y=-0.5000 0.675x0.250   stock x= 1.2625 y=-0.5000 0.675x0.250  MATCH
+   pad 4   custom x= 1.2625 y= 0.0000 0.675x0.250   stock x= 1.2625 y= 0.0000 0.675x0.250  MATCH
+   pad 5   custom x= 1.2625 y= 0.5000 0.675x0.250   stock x= 1.2625 y= 0.5000 0.675x0.250  MATCH
+   pad 6   custom x= 1.2625 y= 1.0000 0.675x0.250   stock x= 1.2625 y= 1.0000 0.675x0.250  MATCH
+   pad 7   custom x= 1.2625 y= 1.5000 0.675x0.250   stock x= 1.2625 y= 1.5000 0.675x0.250  MATCH
+   pad 8   custom x= 0.0000 y= 2.0125 0.250x0.675   stock x=-0.0000 y= 2.0125 0.250x0.675  MATCH
+   pad 9   custom x=-1.2625 y= 1.5000 0.675x0.250   stock x=-1.2625 y= 1.5000 0.675x0.250  MATCH
+   pad 10  custom x=-1.2625 y= 1.0000 0.675x0.250   stock x=-1.2625 y= 1.0000 0.675x0.250  MATCH
+   pad 11  custom x=-1.2625 y= 0.5000 0.675x0.250   stock x=-1.2625 y= 0.5000 0.675x0.250  MATCH
+   pad 12  custom x=-1.2625 y= 0.0000 0.675x0.250   stock x=-1.2625 y= 0.0000 0.675x0.250  MATCH
+   pad 13  custom x=-1.2625 y=-0.5000 0.675x0.250   stock x=-1.2625 y=-0.5000 0.675x0.250  MATCH
+   pad 14  custom x=-1.2625 y=-1.0000 0.675x0.250   stock x=-1.2625 y=-1.0000 0.675x0.250  MATCH
+   pad 15  custom x=-1.2625 y=-1.5000 0.675x0.250   stock x=-1.2625 y=-1.5000 0.675x0.250  MATCH
+   pad 16  custom x= 0.0000 y=-2.0125 0.250x0.675   stock x=-0.0000 y=-2.0125 0.250x0.675  MATCH
+   symbol pins (custom name / stock name / custom type):
+     1   INT2       INT2       bidirectional
+     2   NC         GNDA       passive
+     3   VDD        VDD        power_in
+     4   GNDA       GNDA       power_in
+     5   ~{CSB2}    ~{CSB2}    input
+     6   GNDIO      GNDIO      power_in
+     7   PS         PS         input
+     8   SCK/SCL    SCK/SCL    input
+     9   SDI/SDA    SDI/SDA    bidirectional
+     10  SDO2       SDO2       tri_state
+     11  VDDIO      VDDIO      power_in
+     12  INT3       INT3       bidirectional
+     13  INT4       INT4       bidirectional
+     14  ~{CSB1}    ~{CSB1}    input
+     15  SDO1       SDO1       tri_state
+     16  INT1       INT1       bidirectional
+   symbol pins == footprint pads: OK ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16']
+== TMP117  custom TI_DRV0006B_WSON-6_2x2mm_P0.65mm_NoEPLand  vs  stock Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm
+   pad 1   custom x=-0.9750 y=-0.6500 0.450x0.300   stock x=-0.8875 y=-0.6500 0.375x0.400  SAME PIN POSITION, land size per TI p.41 (stock = generic IPC land)
+   pad 2   custom x=-0.9750 y= 0.0000 0.450x0.300   stock x=-0.8875 y= 0.0000 0.375x0.400  SAME PIN POSITION, land size per TI p.41 (stock = generic IPC land)
+   pad 3   custom x=-0.9750 y= 0.6500 0.450x0.300   stock x=-0.8875 y= 0.6500 0.375x0.400  SAME PIN POSITION, land size per TI p.41 (stock = generic IPC land)
+   pad 4   custom x= 0.9750 y= 0.6500 0.450x0.300   stock x= 0.8875 y= 0.6500 0.375x0.400  SAME PIN POSITION, land size per TI p.41 (stock = generic IPC land)
+   pad 5   custom x= 0.9750 y= 0.0000 0.450x0.300   stock x= 0.8875 y= 0.0000 0.375x0.400  SAME PIN POSITION, land size per TI p.41 (stock = generic IPC land)
+   pad 6   custom x= 0.9750 y=-0.6500 0.450x0.300   stock x= 0.8875 y=-0.6500 0.375x0.400  SAME PIN POSITION, land size per TI p.41 (stock = generic IPC land)
+   pad 7   only in stock (0.0, 0.0, 1.0, 1.6)  (exposed pad - intentionally omitted, TI: leave EP unsoldered)
+   symbol pins (custom name / stock name / custom type):
+     1   SCL        SCL        input
+     2   GND        GND        power_in
+     3   ALERT      ALERT      open_collector
+     4   ADD0       ADD0       input
+     5   V+         V+         power_in
+     6   SDA        SDA        bidirectional
+   symbol pins == footprint pads: OK ['1', '2', '3', '4', '5', '6']
+ALL OK

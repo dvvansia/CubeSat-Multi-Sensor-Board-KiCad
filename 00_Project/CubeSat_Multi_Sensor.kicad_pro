@@ -1,0 +1,78 @@
+{
+  "board": {
+    "design_settings": {}
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "CubeSat_Multi_Sensor.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "priority": 2147483647
+      }
+    ],
+    "meta": {
+      "version": 4
+    }
+  },
+  "pcbnew": {
+    "last_paths": {},
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "4764223d-a19a-533a-93df-119a6b6da86a",
+      "Root"
+    ],
+    [
+      "47d21281-eae8-54c1-baff-e810213dc942",
+      "POWER_INPUT"
+    ],
+    [
+      "5715c4e3-18aa-5249-be9c-f08802faa4f6",
+      "ENVIRONMENTAL_SENSOR"
+    ],
+    [
+      "a007fafa-5c7d-5ad2-9410-a5a261209590",
+      "INERTIAL_SENSOR"
+    ],
+    [
+      "876a63ea-dad8-556b-a38a-380a98b41b71",
+      "TEMPERATURE_SENSOR"
+    ],
+    [
+      "c1025cfe-9694-578c-884d-ccaa21c2bbd8",
+      "COMMUNICATION_INTERFACE"
+    ],
+    [
+      "895ff358-5506-5dad-ac12-1b6bc9a256e2",
+      "OBC_INTERFACE"
+    ]
+  ],
+  "text_variables": {}
+}
